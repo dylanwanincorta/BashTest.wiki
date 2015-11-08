@@ -28,7 +28,7 @@ This runs an executable script.
 
   You can make a file runnable by
 
-    chmod u+x <file name>
+      chmod u+x <file name>
 
 2. the file needs to be in $PATH or you need to specify the location
 
