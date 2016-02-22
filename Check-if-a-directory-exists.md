@@ -1,0 +1,1 @@
+[Check if a directory exists in a shell script](http://stackoverflow.com/questions/59838/check-if-a-directory-exists-in-a-shell-script)
