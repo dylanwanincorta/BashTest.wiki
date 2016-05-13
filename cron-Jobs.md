@@ -16,7 +16,7 @@ It will open the default editor to let you enter the scheduled job.
 
 Examples:
 
-1. Every week (1st day of a week) at 5 am
+#### 1. Every week (1st day of a week) at 5 am
 
 0 5 * * 1 
 
@@ -26,7 +26,7 @@ Examples:
 * = every month of a year 
 1 = 1st day of a week
 
-2. Every day at 12:59 PM
+#### 2. Every day at 12:59 PM
 
 59 12 * * *
 
